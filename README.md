@@ -26,6 +26,7 @@
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/bojjasrihasini
+- Linkedin: https://www.linkedin.com/in/bojja-lakshmi-sri-hasini-1599b3322/
 
 ---
 ⭐ Thanks for visiting my profile!
