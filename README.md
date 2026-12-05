@@ -21,8 +21,10 @@
 
 ## 📂 My Projects
 - VYTRIX – Digital Risk Protection
-- Smart Indirect Solar Dryer
-- Virtual Reality Home Tour
+- VYDRAX - Risk Management
+- CyberSentinal - Web Application
+- CAREER-TWIN - AI Career Guidance
+
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/bojjasrihasini
