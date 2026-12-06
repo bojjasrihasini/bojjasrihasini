@@ -21,7 +21,6 @@
 
 ## 📂 My Projects
 - VYTRIX – Digital Risk Protection
-- VYDRAX - Risk Management
 - CyberSentinal - Web Application
 - CAREER-TWIN - AI Career Guidance
 
